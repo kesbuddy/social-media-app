@@ -1,0 +1,27 @@
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Maven/Gradle
+target/
+build/
+!**/src/main/**/*
+!**/src/test/**/*
+
+# Logs & temp
+*.log
+*.tmp
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+*.iml
+
+# Spring Boot artifacts
+*.jar
+*.war
